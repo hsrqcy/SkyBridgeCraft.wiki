@@ -1,8 +1,8 @@
 
 1.Make sure you have the correct version of Java for the modpack you wish to install. 
-Windows
-Go to Adoptium.net.
-For Minecraft 1.16 : Select Temurin 8 (LTS) as the version.
+# Windows
+## Go to Adoptium.net.
+## For Minecraft 1.16 : Select Temurin 8 (LTS) as the version.
 
 Ubuntu or Debian Linux
 For Minecraft 1.16 or earlier: Run this command from the command line: sudo apt-get install openjdk-8-jre.
