@@ -24,11 +24,14 @@ Start the server.
 
 
 安装服务器：
-### 1.确保你的服务器安装了相对应的java
-Minecraft 1.16 需要安装JAVA 8 版本
-### 2.下载服务器文件到一个空白文件夹，尽可能避免中文路径。
-### 3.解压zip至你建立的空白文件夹内
-### 4.运行startserver.bat（windows）或者startserver.sh（ubuntu),等待对应文件下载完成。尽可能避免网络波动使用steam++代理。
+### 1.安装Java
+确保你的服务器安装了相对应的java。Minecraft 1.16 需要安装JAVA 8 版本
+### 2.服务端文件夹
+下载服务器文件到一个空白文件夹，尽可能避免中文路径。
+### 3.解压zip
+解压服务端zip至你建立的空白文件夹内。
+### 4.运行服务端启动脚本
+startserver.bat（windows）或者startserver.sh（ubuntu),等待对应文件下载完成。尽可能避免网络波动使用steam++代理。
 若下载中断或者文件不完整，重新2和3步骤。
 ### 5.升级服务端
 将你的原来服务端内的world文件夹复制到新的/服务端名称/server/文件夹内即可。
