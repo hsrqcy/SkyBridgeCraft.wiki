@@ -11,7 +11,8 @@ For Minecraft 1.16 or earlier: Run this command from the command line: sudo apt-
 ### 2.Unzip 
 Unzip the downloaded server files into an empty folder. 
 
-### 3.Run the start-server script and wait for the installation to complete.
+### 3.Run the start-server script 
+Run the startserver.bat （windows） or startserver.sh （ubuntu) scripts and wait for the installation to complete.
 
 ### 4.Upgrade the server versions
 
